@@ -9,8 +9,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
   var terminalTextContent = [
       "Name: Kru_alien",
-      "You IP: Loading...",
-      "You System: Loading...",
+      "Your IP: Loading...",
+      "Your System: Loading...",
       "Bio Loaded",
       "Press Enter To Continue",
   ];
